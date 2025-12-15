@@ -1,0 +1,9 @@
+log*
+saved*
+*.log
+*.npy
+*.npz
+*.pkl
+*.csv
+*.pyc
+result*

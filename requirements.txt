@@ -1,0 +1,37 @@
+# TGN-DGraphFin 项目依赖
+
+# 深度学习框架
+torch==1.13.1
+torchvision==0.14.1
+
+# 数据处理
+numpy==1.24.4
+pandas==1.4.1
+
+# 机器学习
+scikit-learn==1.0.2
+
+# 进度条
+tqdm>=4.60.0
+
+# 其他工具
+pathlib>=1.0.1
+argparse>=1.4.0
+
+# 可选依赖 (用于 GPU 加速)
+# cuda-toolkit==11.7  # 如果使用 CUDA 11.7
+
+# 说明:
+# 1. 建议使用 conda 环境进行安装
+# 2. PyTorch 版本需要与 CUDA 版本匹配
+# 3. 如果使用 CPU，安装: torch==1.13.1+cpu
+# 4. 如果使用 CUDA 11.7，安装: torch==1.13.1+cu117
+
+# 安装命令:
+# conda create -n tgn-dgraphfin python=3.8
+# conda activate tgn-dgraphfin
+# pip install -r requirements.txt
+# 
+# 或使用 conda 安装 PyTorch:
+# conda install pytorch==1.13.1 torchvision==0.14.1 cudatoolkit=11.7 -c pytorch -c conda-forge
+
