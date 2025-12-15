@@ -7,3 +7,4 @@ saved*
 *.csv
 *.pyc
 result*
+_*.md
